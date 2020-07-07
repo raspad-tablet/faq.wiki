@@ -1,3 +1,3 @@
 Welcome to the RasPad FAQ
 
-[Screen problem](Screen-Problem.md)
+[Screen-Problem](https://github.com/raspad-tablet/faq/wiki/Screen-Problem)
