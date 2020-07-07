@@ -1,4 +1,4 @@
-###[Home](https://github.com/raspad-tablet/faq/wiki/Home)
+### [Home](https://github.com/raspad-tablet/faq/wiki/Home)
 
 1. No signal source detected, no signal prompt:
     - Is the HDMI cable connected securely?
