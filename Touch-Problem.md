@@ -1,0 +1,1 @@
+[Home](https://github.com/raspad-tablet/faq/wiki/Home)
