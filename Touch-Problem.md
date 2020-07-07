@@ -1,1 +1,5 @@
-[Home](https://github.com/raspad-tablet/faq/wiki/Home)
+1. Touch function is not available
+   - Please check whether the USB cable is fully inserted
+
+
+
