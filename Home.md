@@ -1,3 +1,3 @@
 Welcome to the RasPad FAQ
 
-[Screen problem](Screen problem)
+[Screen problem](Screen-Problem.md)
