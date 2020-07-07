@@ -19,7 +19,7 @@ A: Above 16GB.
 
 
 ### Q: Does this Raspad support Ezblock APP?
-A: You need to use an Ezblock Bluetooth Doungle module to connect to Bluetooth if you have Ezblock APP related hardware products that can not be connected directly. Ezblock APP cannot control the inner RPi board of Raspad but the outer RPi board.
+A: Please use an Ezblock Bluetooth Doungle to connect to Bluetooth if your hardware products cannot use Ezblock APP directly. Ezblock APP cannot control the inner RPi board of Raspad but the outer RPi board.
 
 
 ### Notice
