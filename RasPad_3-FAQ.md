@@ -16,6 +16,9 @@ A: Sorry, the STL files are not public.
 ### Q: Is the battery a standard 18650 cluster that one might be able to add additional cells in parallel "unofficially" of course?
 A: It uses a standard 18650 battery pack. If you want to make a parallel battery pack, you need to make a battery protection board to protect the battery.
 
+### Q: Can the RasPad be used as a monitor for the Jetson Nano for AI? 
+A: Not support, RasPad3 does not support external devices.
+
 ### Q:Limited access to the GPIO and Camera
 A: We reserved all the GPIO slot on raspberry pi for users, to keep the possibility for RasPad. And you will just need to prepare a GPIO break out board for the expansion. For the breakout cables, the usual 40-pin rainbow cable will be fine.
 Since we consider the camera as an extension, it is currently not support to fix the camera on the Raspad.
