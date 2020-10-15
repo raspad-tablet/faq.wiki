@@ -11,7 +11,7 @@ A: It is 30W.
 A: the specifications of the adapter interface is 5.5 mm x 2.5mm, with DC 15V.
 
 ### Q:Would it be possible to release the case as STL files so it can be modded by the community?
-A: Sorry, the STL files is not public.
+A: Sorry, the STL files are not public.
 
 ### Q: Is the battery a standard 18650 cluster that one might be able to add additional cells in parallel "unofficially" of course?
 A: It uses a standard 18650 battery pack. If you want to make a parallel battery pack, you need to make a battery protection board to protect the battery.
