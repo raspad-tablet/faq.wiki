@@ -8,7 +8,7 @@ A: We will consider this suggestion.
 A: It is 30W.
 
 ### Q:What are the specifications of adapter interface?
-A: the specifications of the adapter interface is 5.5 mm x 2.5mm, with DC 15V.
+A: The specifications of the adapter interface is 5.5 mm x 2.5mm, with DC 15V.
 
 ### Q:Would it be possible to release the case as STL files so it can be modded by the community?
 A: Sorry, the STL files are not public.
